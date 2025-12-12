@@ -1,0 +1,155 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+.header
+{
+    width: 100%;
+}
+.header .top_header
+{
+    max-width: 100%;
+    display: flex;
+    padding: 10px 10px;
+    background-color: #f6f7f8;
+}
+.header .top_header .icon
+{
+    margin-left: 20px;
+    color: #ababab;
+    font-size: 19px;
+}
+.header .top_header .info p
+{
+    margin-left: 10px;
+    color: #ababab;
+}
+.mid_header
+{
+    display: flex;
+    padding: 20px 40px;
+    max-width: 100%;
+    justify-content: space-between;
+}
+.mid_header .logo img{
+
+    cursor: pointer;
+    object-fit: cover;
+    max-width: 100%;
+    width: 200px;
+    background-color: #cd1e76;
+    padding: 10px;
+    border-radius: 10px;
+    
+}
+.mid_header .search_box input{
+    padding: 10px 10px;
+    outline: none;
+    background-color: none;
+    border-radius: 5px 0px 0px 5px;
+    width: 250px;
+    border: none;
+    border: 1px solid #8a8a8a;
+}
+.mid_header .search_box button{
+    padding: 10px 10px;
+    border-radius: 0px 5px 5px 0px;
+    outline: none;
+    border: none;
+    border: 1px solid #cd1e76;
+    width: 50px;
+    background: #cd1e76;
+    color: white;
+    cursor: pointer;
+    margin-right: 280px;
+    transition: 0.5s;
+    font-weight: 600;
+}
+.mid_header .search_box button:hover{
+    background: #fed700;
+    border: 1px solid #fed700;
+    color: #cd1e76;
+
+}
+.mid_header .user{
+    display: flex;
+    margin-right: 30px;
+
+}
+.mid_header .user .icon{
+    margin-top: 10px;
+    margin-right: 10px;
+    font-size: 20px;
+}
+.btn button
+{
+    margin-top: 10px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    background: none;
+    cursor: pointer;
+
+}
+.last_header 
+{
+    width: 100%;
+    padding: 10px 10px;
+    display: flex;
+    background: #232323;
+    justify-content: space-between;
+}
+.last_header .user_login{
+    margin: 10px 30px 0px 30px ;
+    display: flex;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    gap: 5px;
+
+}
+.last_header .user_login p{
+    margin-top: 7px;
+}
+.last_header .user_login .icon
+{
+    font-size: 30px;
+}
+.last_header .nav ul
+{
+    display: flex;
+    margin-top: 20px;
+}
+.last_header .nav ul li{
+    list-style: none;
+    
+
+}
+.last_header .nav ul li .link
+{
+    
+    margin-right: 20px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+    transition: 0.5s;
+    
+}
+.last_header .nav ul li .link:hover
+{
+    color: #fed700;
+}
+.last_header .offer
+{
+    margin-right: 10px;
+    padding: 20px 20px;
+    background: yellow;
+    border-radius: 10px;
+}
+.last_header .offer p{
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #232323;
+}
